@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="354" height="328" viewBox="0 0 354 328" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sariq diagonal" clip-path="url(#clip0_0_31)">
+<path id="Vector" d="M335 0H354V328H152L335 0Z" fill="#FFC531"/>
+<g id="Vector_2">
+<path d="M332 0L149 328Z" fill="black"/>
+<path d="M332 0L149 328" stroke="#73806F"/>
+</g>
+<g id="Vector_3" opacity="0.55">
+<path d="M231 240H268ZM221 258H249ZM279 219H310ZM187 295H240Z" fill="black"/>
+<path d="M231 240H268M221 258H249M279 219H310M187 295H240" stroke="#73806F"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_31">
+<rect width="354" height="328" fill="white"/>
+</clipPath>
+</defs>
+</svg>

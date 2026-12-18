@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="684" height="397" viewBox="0 0 684 397" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Frame" clip-path="url(#clip0_0_7)">
+<path id="Vector" d="M230 0H684V397H0L230 0Z" fill="url(#pattern0_0_7)"/>
+<path id="Vector_3" d="M415 0H684V397H183L415 0Z" fill="#FFC531"/>
+<g id="Vector_4" opacity="0.33">
+<path d="M420 0L189 397Z" fill="black"/>
+<path d="M420 0L189 397" stroke-width="4" stroke="#1C211E"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_7">
+<rect width="684" height="397" fill="white"/>
+</clipPath>
+<pattern id="pattern0_0_7" patternUnits="userSpaceOnUse" patternTransform="matrix(28 0 0 28 0 0)" preserveAspectRatio="none" viewBox="0 0 28 28" width="1" height="1">
+<g id="pattern0_0_7_inner">
+<g id="Frame_2" clip-path="url(#clip1_0_7)">
+<path id="Vector_2" opacity="0.42" d="M28 0H0V28" fill="none" stroke="#546053"/>
+</g>
+</g>
+</pattern><clipPath id="clip1_0_7">
+<rect width="28" height="28" fill="white"/>
+</clipPath>
+</defs>
+</svg>

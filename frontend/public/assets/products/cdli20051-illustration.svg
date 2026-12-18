@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img" aria-label="INGCO CDLI20051 cordless drill illustration">
+  <defs>
+    <linearGradient id="shell" x2=".2" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffcf53"/><stop offset=".58" stop-color="#ffad20"/><stop offset="1" stop-color="#e17806"/></linearGradient>
+    <linearGradient id="rubber" x2=".24" y2="1"><stop stop-color="#42433d"/><stop offset=".5" stop-color="#20211e"/><stop offset="1" stop-color="#10110f"/></linearGradient>
+    <linearGradient id="chuck" x1="0" x2="0" y2="1"><stop stop-color="#565853"/><stop offset=".47" stop-color="#2e302c"/><stop offset="1" stop-color="#11120f"/></linearGradient>
+    <pattern id="knurl" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-14)"><path d="M0 0h2v8H0z" fill="#9da092" opacity=".45"/></pattern>
+    <clipPath id="nose"><path d="M58 100q7-11 19-12h44v69H77q-11-1-19-10z"/></clipPath>
+  </defs>
+  <ellipse cx="279" cy="383" rx="140" ry="15" fill="#000" opacity=".32"/>
+  <path d="M56 110H44q-8 1-8 9v11q0 7 8 8h12z" fill="#a3a397"/>
+  <path d="M57 99l38-19 33 4 19 78-46 5-44-19z" fill="url(#chuck)" stroke="#10110f" stroke-width="3"/>
+  <path d="M58 100q7-11 19-12h44v69H77q-11-1-19-10z" fill="url(#knurl)" clip-path="url(#nose)"/>
+  <path d="M120 81l41-4 17 82-48 6z" fill="#20211e" stroke="#121410" stroke-width="3"/>
+  <path d="M138 91l5 24m8-26 5 24m-13 16 5 23m9-25 5 23" stroke="#a5a190" stroke-width="2" opacity=".55"/>
+  <path d="M165 77l34-17 96-7 78 9q35 9 36 43l2 36q-2 26-32 33l-75 7-33 13-11 37 13 65 22 17-18 29-82 1-6-22 13-31-5-67 9-42-27-10-14-29z" fill="url(#shell)" stroke="#553210" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M335 60l40 4q33 9 34 42l2 36q-2 21-28 30l-34 4q17-31 10-72z" fill="url(#rubber)"/>
+  <path d="M219 177l38-7 62 3-48 22-12 45 15 62-22 19-40-2 5-36-13-53z" fill="url(#rubber)" stroke="#1b1c17" stroke-width="3"/>
+  <path d="M220 231l24-8m-23 20 21-7m-19 19 21-6m-19 19 20-6m-19 20 21-7m-19 19 19-6" stroke="#62645a" stroke-width="2" opacity=".65"/>
+  <path d="M204 174l-12 10v24q5 11 18 6l9-28z" fill="#1a1b16"/>
+  <path d="M211 62l8-14h60l18 9-3 6zM223 167l27-6 17 7-6 10h-36z" fill="#252620"/>
+  <path d="M181 91l26-16 101-7 34 8" fill="none" stroke="#ffe292" stroke-width="3" opacity=".8"/>
+  <path d="M314 143l28-5m-27 12 27-5m-26 12 24-4" stroke="#54411d" stroke-width="3" stroke-linecap="round"/>
+  <rect x="221" y="91" width="109" height="42" rx="6" fill="#24251e" transform="rotate(-4 221 91)"/>
+  <text x="232" y="121" font-family="Arial,sans-serif" font-size="26" font-weight="900" fill="#ffbf2e" transform="rotate(-4 232 121)">INGCO</text>
+  <path d="M183 318l109-7q17 1 24 14l17 13-3 31-17 13-123 5-25-13 2-37z" fill="url(#rubber)" stroke="#141511" stroke-width="4"/>
+  <path d="M166 342l29 12 121-6 15-8v12l-16 9-121 8-29-11z" fill="#ffb524"/>
+  <path d="M191 359l110-6v17l-103 6z" fill="#292b23"/>
+  <text x="219" y="371" font-family="Arial,sans-serif" font-size="15" font-weight="900" fill="#ffd24d">20V · P20S</text>
+  <path d="M186 319l23-15 71-3 15 12-89 9z" fill="#ee9413"/>
+  <path d="M178 332l13 2m-12 4 13 3m105-20 8 6m-12-4 8 7" stroke="#656758" stroke-width="2" stroke-linecap="round"/>
+</svg>
